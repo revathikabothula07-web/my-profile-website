@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <rect width="300" height="300" rx="150" fill="#dce8f7"/>
+  <circle cx="150" cy="108" r="55" fill="#f0c7a5"/>
+  <path d="M95 105 Q95 35 150 40 Q210 40 207 112 Q185 75 145 78 Q120 78 95 105" fill="#30364b"/>
+  <path d="M55 285 Q62 190 150 190 Q238 190 245 285" fill="#5479aa"/>
+  <text x="150" y="270" font-family="Arial" font-size="16" text-anchor="middle" fill="white">REVATHI</text>
+</svg>
